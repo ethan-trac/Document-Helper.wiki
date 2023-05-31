@@ -44,3 +44,11 @@
 | Responsibilities | Collaborators |
 | --- | --- |
 | Display message contingent on action | App |
+
+## Tabview
+
+| Responsibilities | Collaborators |
+| --- | --- |
+| Hold tab contents for different use cases | App |
+|     | ConfirmationWindow |
+|     | ToplevelWindow |
